@@ -34,12 +34,7 @@
 
 | Repositorio | Qué es |
 |---|---|
-| [`mimic-desde-cero`](#) | Primeros pasos con MIMIC-IV en español: acceso, configuración, primeras consultas y errores típicos |
-| [`[repo-tesis]`](#) | Código de mi trabajo doctoral sobre ventilación mecánica prolongada |
-| [`[repo-paper]`](#) | Análisis reproducible de [paper] |
-| [`datathon-materials`](#) | Slides y notebooks de datathons y talleres |
-| [`elchicodelosdatos-code`](#) | El código detrás de los conceptos que explico en redes |
-| [`[repo-utils]`](#) | Funciones que reutilizo en proyectos con datos clínicos |
+
 
 > En estos repositorios nunca se sube información de pacientes. MIMIC y eICU requieren acceso acreditado a través de PhysioNet bajo sus acuerdos de uso de datos.
 
